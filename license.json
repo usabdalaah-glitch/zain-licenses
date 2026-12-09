@@ -1,7 +1,7 @@
 {
   "customer_001": {
-    "active": false,
-    "expires": "2027-01-05"
+    "active": true,
+    "expires": "2027-01-08"
   },
   "customer_002": {
     "active": false,
