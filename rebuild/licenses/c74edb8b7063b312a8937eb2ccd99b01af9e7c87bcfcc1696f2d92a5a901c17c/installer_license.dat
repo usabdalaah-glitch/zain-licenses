@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "layer": "installer",
+    "license_id": "ZAINCHECKER-SETUP",
+    "customer_id": "customer_setup_qa2",
+    "company_name": "ZainChecker QA",
+    "activation_code": "c74edb8b7063b312a8937eb2ccd99b01af9e7c87bcfcc1696f2d92a5a901c17c",
+    "expires_at": "2099-12-31",
+    "status": "active"
+  },
+  "signature": "uJ0rq+p2fK2SMl955rFApwwkOrZJj42WH5bKEcCKqr7Y2JhXkPGgMcKoUlPwCI4y84nPh3OkZbBf+b+xwfuXOEf4jBQCiJOz4WAqVnt53Cud7absTAnuYVHNNLO/Z18klpOOU7Y1HhKIZNZY+DEjjxiQv9ku6CL3InZVGUICBR9AC9mmWVUzORfAszZlfiW+NKo9zhpRmRKNKORo+8xyzuwL491NLiy5Nl2v00aIqOlI7EaxuSXsrTgL/mwan37Kvnca6WF7w990JCjsLYCTJXeHq+ExvTe/5sfxxbjGs3um+CGEdFEWbHXHTxcZvzTG1XDjsFKatLlg4L5cMmtnuDqAnfT3MjyUZG+K/oMmOApxus9WH5hjJNCenfJTopoILakmQQ0W6C+t0W8OyWXl8dDzU9IcEj8RomakV/S5uL5E+Zef8rzdwN1Q/XVufE3bKZz2E5Wz+JkP7c9n0HSdsO6uGAc442+rYSwYgfNNiU8H0szZVCXqrTV+kTEL5jl8"
+}
