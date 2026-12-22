@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "layer": "installer",
+    "license_id": "TAMARACHECKER-SETUP",
+    "customer_id": "customer_almawared",
+    "company_name": "الموارد",
+    "activation_code": "df4776da7dedab79f28f84af65d0475c2a76298a3eab7d736319f1f88c2dddbc",
+    "expires_at": "2027-01-01",
+    "status": "active"
+  },
+  "signature": "ElwqF9huz3q7mmyb2WNrKrDep/83ilxdpUVip0yw2d6s/5R6JzzizOR7fPlCFeAwSnfVRAKKIOUQsoAIq8SeMKlpvnenfmAgwe0j3HupEeP7HQQzQz3Gz2CEIiuIQcVzfPTEner4RK5yzkRbkKyo0YLrnWGiE4iOF5XB6dJW2SKlIK1awXtsjwa4qtHYHozQ8lbX8przCfveHHw/ByVOf/hba/VBW4j3emqp3tPwsURnU0bMCPzX8lIei9Hdhvn3WKj+ZsX5w2nd0ArSP4gcMrrvQkOHOY88FcdXo7c1dp24LqieJHN6G6Mh4ZEIWZ1RIMnEX2Bc+kJpU1qQwf8jI0fspWKv/MnbxU6fxuag/U7MFJbR3r78TRBaq3mCeBVcm24ooBxTXlWAPRlh3Q67em3P33YZLcse5uO+h4O3VaMT8u5UuCEkIoL5OPUNNzkkpvHldVwXZdHx3wRtpqHV744ASX0LAf6XkuvPuuujg1ia57UEU7aSnGh/PrBz6M/z"
+}
