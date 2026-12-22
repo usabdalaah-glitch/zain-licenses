@@ -10,10 +10,10 @@ This folder contains the signed-license service for ZainChecker Rebuild 2.x. The
    - `installer_license.dat`
    - `application_license.dat`
 4. The application verifies all three signatures with `public_key.pem`, checks layer IDs, customer identity, status and expiry, and rejects any mismatch.
-5. Setup requires Project + Installer authorization. The runtime receives Project + Application authorization in the current Windows user's LocalAppData.
+5. Setup requires Project + Installer authorization. The runtime receives Project + Application authorization in the current Windows user's LocalAppData. The trust anchor is embedded in both executables so replacing a neighboring PEM file cannot replace the verification key.
 
 ## Security
-- Only the RSA public key and signed license documents belong here.
+- Only the RSA public key and signed license documents belong here. The public key is also embedded directly into the compiled app and Setup helper; the standalone PEM here is published for administrative verification and transparency, not loaded as a replaceable runtime trust file.
 - The RSA private key, its passphrase, the customer registry and raw activation codes must never be uploaded.
 - Each document is RSA-3072 / SHA-256 signed independently.
 - Activation codes are stored only as SHA-256 digests inside signed payloads and in the path, never as plaintext.
