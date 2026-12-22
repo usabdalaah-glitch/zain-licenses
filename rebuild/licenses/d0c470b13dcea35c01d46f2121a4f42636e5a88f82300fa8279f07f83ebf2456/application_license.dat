@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "layer": "application",
+    "license_id": "ZAINCHECKER-APPLICATION",
+    "customer_id": "mahmoud_araffa",
+    "company_name": "محمود عرفه",
+    "activation_code": "d0c470b13dcea35c01d46f2121a4f42636e5a88f82300fa8279f07f83ebf2456",
+    "expires_at": "2027-01-21",
+    "status": "active"
+  },
+  "signature": "QLigFV+g573mi3e0ZM/LFEYTj8WjO7WXpDmQ+PTjNrO8PXqbxavK1GOLWhwnOP3xZzmaAE97YKqwxVVN6UwEkXQNAN7tnoSFQ2GdPq9wVssQIqJnuEECfy0TT9kKQtxmbSNjNk4jXb1AY4I5g5U6AwBs+JSSg5NX1+8ImfLLDBdkhStopW6NksGOuVltXVUdG2IaNc7YuwGIxkQIGZrqZflOm+YoYfrM9h9nlwBeD4IPWTctc/43Vn3Q7yEKD2BnOXz6/f18cN5f7UOE2tRrrNZnz0zhEUcav0VmT0gXgcG8SAxvtXsNHY15uLXt1WqFahO6oanwAwQ7EISHAV1TCzb/fuk1XJDONPeQ/kKMZb4x8Isnei4awhEeJfynEtAzk8MvPnHbuvqqi1lkzqxisJKLTvAXUTqzllQ2JqJP0cHQuosXO/DJKQO0aPeJJcRoZmHbOKZodu/dBrjRR6R/KBx0FdvSjm2c/TvVwtGvFnyjkWU6TQQqRRW6spUQcB6G"
+}
