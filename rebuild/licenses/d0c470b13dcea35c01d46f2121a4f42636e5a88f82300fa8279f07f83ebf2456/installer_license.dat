@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "layer": "installer",
+    "license_id": "ZAINCHECKER-SETUP",
+    "customer_id": "mahmoud_araffa",
+    "company_name": "محمود عرفه",
+    "activation_code": "d0c470b13dcea35c01d46f2121a4f42636e5a88f82300fa8279f07f83ebf2456",
+    "expires_at": "2027-01-21",
+    "status": "active"
+  },
+  "signature": "HzgwibDX9vEkOYAi3gVyPMJn1xex8zsbx4ovd+HwhN+5aAgT/MZHnwXRVpwq2H2B7dgoyLRczgRJhPG1i05CnIxyXqUH48RGsEhPHVAjGqujXKvmwESb05JnOg6NfFOmUr+KZ1LDfrN5mMv7v4h/yc1Srjbt3EmWujjDSFHg8337rNNS/Y1PpIllaO4x3nThwtMkKI6U7Dmt70t0zy1agBPAaLIKLKfYkANeKIQ+ZRPhwQ6o6UpWbVI+U3vzwYQhuTL1iZIuI64FCr9QSe9LYj9Oxn1CTjvKB6tqIePmRIAX1wa8b6lYlAVzBfHymfKp0TpRWaHH6jAYSx0/j31pinMy+RqGMXSku0Bt07A8e2VSSoS1wsbBFioyYbbM2j+XIG8XgM0czXxrlPfytfYuYxEg/BGazmEn/szVCWBkP/Db454l+tyY3B6gAvLaDTumlkURFH1GkKZtV1WNkpEvlS7awYH6zHrKM1AfV+wVTCd2NZEISVVk/H/JPGD6cGHd"
+}
