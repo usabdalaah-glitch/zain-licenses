@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "layer": "project",
+    "license_id": "TAMARACHECKER-PROJECT",
+    "customer_id": "customer_almawared",
+    "company_name": "الموارد",
+    "activation_code": "df4776da7dedab79f28f84af65d0475c2a76298a3eab7d736319f1f88c2dddbc",
+    "expires_at": "2027-01-01",
+    "status": "active"
+  },
+  "signature": "W8QcakT7YrQMDD4e74zzqHYIKVdbDMi3FG5eQx7LI08YtwTHqtmCfs+BU+lkds681pTjpy7Ca+Xu5KfOQxej7uljaiA0FOT57tGlhjqzOEIYN13ALuxwGghJX8OcSDgmA4DhuJolh9KDGqD/81hBMtvqx7yMXa3MlEcw0u2FJ3W6H3bBJHgyyDT7l1ViblNh1BwGQ1L0VB3RKxBm59kEK0I8Hvq/nbkQbZcaiz2ZTj6BpmgNRnZwe2p1GTS1v3yrVSa8wKUFA0cy09r7jbps59zNLPOpMEdluKNqZ0PjXeNor37ZwTDRQ7iBTeXnTZ9xc6TB+s+cswxX6cIFUTmnBysqAR7L980L7POY6i2a5YQdbp54ZIu3T5hHdZGGpCB8uNNpZGpyHE9rG1tHUHELejXkaq254ALDEiOwuFwT+EBneNEgL2huzSmINV3LEjgVCesRsegC9m+EN/mrnSWWo9MmQHs/is7cseRs1zeX6Wrt5KG7qZBmWpHQSPDYaxR6"
+}
