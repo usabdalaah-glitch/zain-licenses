@@ -2,7 +2,7 @@
   "schema_version": 1,
   "product": "ZainChecker",
   "config_type": "installer",
-  "target_version": "1.4.0",
+  "target_version": "1.4.1",
   "license_file": "license.json",
   "license_validation": {
     "format": "original-customer-map",
@@ -18,14 +18,16 @@
       "License.ps1",
       "Launcher.ps1",
       "Run_ZainChecker.ps1",
+      "EdgeDriverManager.ps1",
       "Launch_ZainChecker.vbs",
       "EdgeRepair.ps1"
     ],
     "edge_driver": {
-      "source": "https://msedgedriver.microsoft.com/",
-      "require_version_compatibility": true,
+      "source": "Microsoft official WebDriver download catalog and https://msedgedriver.microsoft.com/",
+      "resolve_strategy": "exact browser version first, official catalog fallback",
+      "require_first_three_version_components_match": true,
       "require_valid_authenticode_signature": true
     }
   },
-  "implementation_status": "implemented_in_dev_build_pending_clean_machine_validation"
+  "implementation_status": "built_and_driver_tested_pending_clean_machine_install_validation"
 }
